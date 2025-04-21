@@ -5,11 +5,11 @@ _From Base of the Porch Stairway (R), Counter-Clockwise Around the Perimeter of 
 
 
 
-| Common Name | Species | Genus | 2025-04-19 |
+| Common Name | Species | Notes | 2025-04-19 |
 |-------------|---------|-------|-------|
 | Ajuga | | | [<img src="https://github.com/flyingfishflash/garden/blob/main/images/2025-04-19/2025-04-19T11_16_20-04_00.JPEG" width="250">](https://github.com/flyingfishflash/garden/blob/main/images/2025-04-19/2025-04-19T11_16_20-04_00.JPEG) |
 | Sensitive Fern | Onoclea | | [<img src="https://github.com/flyingfishflash/garden/blob/main/images/2025-04-19/2025-04-19T11_33_10-04_00.JPEG" width="250">](https://github.com/flyingfishflash/garden/blob/main/images/2025-04-19/2025-04-19T11_33_10-04_00.JPEG) |
-| Chameleon-plant | | | [<img src="https://github.com/flyingfishflash/garden/blob/main/images/2025-04-19/2025-04-19T11_34_44-04_00.JPEG" width="250">](https://github.com/flyingfishflash/garden/blob/main/images/2025-04-19/2025-04-19T11_34_44-04_00.JPEG) |
+| Chameleon-plant | | Invasive | [<img src="https://github.com/flyingfishflash/garden/blob/main/images/2025-04-19/2025-04-19T11_34_44-04_00.JPEG" width="250">](https://github.com/flyingfishflash/garden/blob/main/images/2025-04-19/2025-04-19T11_34_44-04_00.JPEG) |
 | Virginia Bluebell | | | [<img src="https://github.com/flyingfishflash/garden/blob/main/images/2025-04-19/2025-04-19T11_37_59-04_00.JPEG" width="250">](https://github.com/flyingfishflash/garden/blob/main/images/2025-04-19/2025-04-19T11_37_59-04_00.JPEG) |
 | Vinca | | | [<img src="https://github.com/flyingfishflash/garden/blob/main/images/2025-04-19/2025-04-19T11_38_55-04_00.JPEG" width="250">](https://github.com/flyingfishflash/garden/blob/main/images/2025-04-19/2025-04-19T11_38_55-04_00.JPEG) |
 | Grape Hyacinth | | | [<img src="https://github.com/flyingfishflash/garden/blob/main/images/2025-04-19/2025-04-19T11_39_54-04_00.JPEG" width="250">](https://github.com/flyingfishflash/garden/blob/main/images/2025-04-19/2025-04-19T11_39_54-04_00.JPEG) |
@@ -26,7 +26,7 @@ _From Base of the Porch Stairway (R), Counter-Clockwise Around the Perimeter of 
 | Creeping Jenny | | | [<img src="https://github.com/flyingfishflash/garden/blob/main/images/2025-04-19/2025-04-19T12_02_01-04_00.JPEG" width="250">](https://github.com/flyingfishflash/garden/blob/main/images/2025-04-19/2025-04-19T12_02_01-04_00.JPEG) |
 | Lemon Balm | | | [<img src="https://github.com/flyingfishflash/garden/blob/main/images/2025-04-19/2025-04-19T12_03_11-04_00.JPEG" width="250">](https://github.com/flyingfishflash/garden/blob/main/images/2025-04-19/2025-04-19T12_03_11-04_00.JPEG) |
 | Black-Eyed Susan | | | [<img src="https://github.com/flyingfishflash/garden/blob/main/images/2025-04-19/2025-04-19T12_04_13-04_00.JPEG" width="250">](https://github.com/flyingfishflash/garden/blob/main/images/2025-04-19/2025-04-19T12_04_13-04_00.JPEG) |
-| Ground Elder (Invasive, Rhizomous) | | | [<img src="https://github.com/flyingfishflash/garden/blob/main/images/2025-04-19/2025-04-19T12_05_49-04_00.JPEG" width="250">](https://github.com/flyingfishflash/garden/blob/main/images/2025-04-19/2025-04-19T12_05_49-04_00.JPEG) |
+| Ground Elder | | Invasive | [<img src="https://github.com/flyingfishflash/garden/blob/main/images/2025-04-19/2025-04-19T12_05_49-04_00.JPEG" width="250">](https://github.com/flyingfishflash/garden/blob/main/images/2025-04-19/2025-04-19T12_05_49-04_00.JPEG) |
 | Scarlet Bee Balm | | | [<img src="https://github.com/flyingfishflash/garden/blob/main/images/2025-04-19/2025-04-19T12_06_43-04_00.JPEG" width="250">](https://github.com/flyingfishflash/garden/blob/main/images/2025-04-19/2025-04-19T12_06_43-04_00.JPEG) |
 | Vinca Major? | | | [<img src="https://github.com/flyingfishflash/garden/blob/main/images/2025-04-19/2025-04-19T12_07_31-04_00.JPEG" width="250">](https://github.com/flyingfishflash/garden/blob/main/images/2025-04-19/2025-04-19T12_07_31-04_00.JPEG) |
 | Dusky crane's-bill | | | [<img src="https://github.com/flyingfishflash/garden/blob/main/images/2025-04-19/2025-04-19T12_08_47-04_00.JPEG" width="250">](https://github.com/flyingfishflash/garden/blob/main/images/2025-04-19/2025-04-19T12_08_47-04_00.JPEG) |
